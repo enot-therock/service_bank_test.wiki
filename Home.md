@@ -9,7 +9,7 @@
 Команда: Дорохов Илья ([@github-username](https://github.com/github-username))
 
 Документация:
-- [Требования (User Stories)](https://github.com/your-username/your-repo-name/wiki/Требования)
+- [Требования (User Stories)](https://github.com/enot-therock/service_bank_test/wiki/Требования)
 - [Архитектура](https://github.com/your-username/your-repo-name/wiki/Архитектура)
 - [REST API Documentation](https://github.com/your-username/your-repo-name/wiki/API-Documentation)
 - [Развертывание](https://github.com/your-username/your-repo-name/wiki/Развертывание)
