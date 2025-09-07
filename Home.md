@@ -11,5 +11,5 @@
 Документация:
 - [Требования (User Stories)](https://github.com/enot-therock/service_bank_test/wiki/Требования)
 - [Архитектура](https://github.com/enot-therock/service_bank_test/wiki/Архитектура)
-- [REST API Documentation](https://github.com/enot-therock/service_bank_test/wiki/API - Documentation)
+- [REST API Documentation](https://github.com/enot-therock/service_bank_test/wiki/API-%E2%80%90-Documentation)
 - [Развертывание](https://github.com/enot-therock/service_bank_test/wiki/Развертывание)
