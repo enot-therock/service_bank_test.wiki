@@ -6,4 +6,4 @@
   Для удобного просмотра и взаимодействия с API воспользуйтесь нашим публично развернутым Swagger UI: [(http://localhost:8080/swagger-ui/index.html)]
 
 * Файл спецификации
-Исходный файл спецификации доступен здесь: [swagger.json](resources/swagger.json)
+Исходный файл спецификации доступен здесь: (resources/swagger.json)
